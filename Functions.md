@@ -15,7 +15,13 @@
 
 ## Token Age Consumed - [INFO](https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/)
 
-- Age of Coins Per Wallet
+- Age of Coins per Wallet
 
 From a fundamental perspective, spikes in Token Age Consumed are one of the most reliable volatility markers in crypto. When a lot of ‘old money’ begins to move, there’s nearly always a good reason for it. Whatever it is - you want to know when it happens.
+
+## Long-term Holder Positions - [INFO](https://insights.glassnode.com/the-week-on-chain-week-10-2021/)
+
+- Age of Coins per Wallet
+
+Long-term holders (LTH) are classified as those who hold coins older than 155-days, and/or withdraw coins into wallets displaying characteristics of cold storage or long-term hodler heuristics.
 
