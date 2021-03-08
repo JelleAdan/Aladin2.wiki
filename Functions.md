@@ -1,4 +1,4 @@
-# Balances per wallet
+## Balances per wallet
 
 - Balances per wallet
 - Gemiddelde inkoopwaarde per token per wallet
