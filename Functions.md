@@ -27,5 +27,7 @@ Long-term holders (LTH) are classified as those who hold coins older than 155-da
 
 ## Short-term Holder Positions - [INFO](https://insights.glassnode.com/the-week-on-chain-week-10-2021/)
 
+- Age of Coins per Wallet
+
 Short-term holders (STH) are classified as those owning relatively young coins (< 155-days old). STHs typically make up the majority of day-to-day traffic on-chain. In on-chain analysis, we often assume STHs are transient users, speculators and day-traders whom are more sensitive to price volatility.
 
