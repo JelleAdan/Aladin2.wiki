@@ -9,5 +9,7 @@
 
 | Function | Santiment |
 | --- | --- |
-| Balances per wallet | V |
+| Balances per wallet | :heavy_check_mark: |
+| Average purchase value per wallet | :x: |
+| Average profit value per wallet | :heavy_check_mark: |
 
