@@ -13,7 +13,7 @@
 | Average purchase value per wallet | :x: |
 | Average profit value per wallet | :heavy_check_mark: |
 
-## Token Age Consumed - [https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/](INFO)
+## Token Age Consumed - [INFO](https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/)
 
 - Age of Coins Per Wallet
 
