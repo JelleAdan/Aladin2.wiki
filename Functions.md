@@ -13,3 +13,7 @@
 | Average purchase value per wallet | :x: |
 | Average profit value per wallet | :heavy_check_mark: |
 
+## Indicators
+
+* Token Age Consumed: From a fundamental perspective, spikes in Token Age Consumed are one of the most reliable volatility markers in crypto. When a lot of ‘old money’ begins to move, there’s nearly always a good reason for it. Whatever it is - you want to know when it happens.
+
