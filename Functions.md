@@ -15,7 +15,7 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-Financial Data Santiment | | Social & Sentiment
+Financial Data Santiment | Social & Sentiment
 ------------ | -------------
 DEX Trades | Community Messages Count
 Ethereum Spent | Emerging Trends
