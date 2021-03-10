@@ -20,9 +20,9 @@ Financial Data Santiment | Social & Sentiment | Development | Network Value (On-
 DEX Trades | Community Messages Count | Development Activity | Market Value To Realized Value
 Ethereum Spent | Emerging Trends | Github Activity | NVT
 Market Cap in USD | Sentiment Metrics |  | Realized Value
-Mean Coin Age | Social Dominance |  | 
-OHLC (Open-High-Low-Close) | Social  Volume |  | 
-Price in BTC | Top Social Gainers/Losers |  | 
+Mean Coin Age | Social Dominance |  | Daily Active Addresses
+OHLC (Open-High-Low-Close) | Social  Volume |  | Daily Active Deposits
+Price in BTC | Top Social Gainers/Losers |  |  Network Growth
 Price in USD |  |  | 
 Spent Coin Cost |  | 
 Trading Volume in USD |  |  
