@@ -16,6 +16,7 @@ Company | Monthly Pricing | Yearly |
 Function | Santiment | Nansen | Glassnode |
 --- | --- | --- |--- |
 | Exchange flows |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Stablecoins one exchanges |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Balances per wallet | :heavy_check_mark: |
 | Average purchase value per wallet | :x: |
 | Average profit value per wallet | :heavy_check_mark: |
