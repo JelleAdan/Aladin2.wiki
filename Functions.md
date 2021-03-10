@@ -14,6 +14,20 @@
 | Average profit value per wallet | :heavy_check_mark: |
 | Financial data | :heavy_check_mark: 
 
+| Function | [Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
+| --- | --- |
+DEX Trades
+Ethereum Spent
+Market Cap in USD
+Mean Coin Age
+OHLC (Open-High-Low-Close)
+Price in BTC
+Price in USD
+Spent Coin Cost
+Trading Volume in USD
+
+
+
 ## Token Age Consumed - [INFO](https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/)
 
 - Age of Coins per Wallet
