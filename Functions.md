@@ -7,7 +7,7 @@
 
 ## Competition analysis 
 
-Company| Monthly Pricing | Yearly |
+Company | Monthly Pricing | Yearly |
 ------------ | -------------| -------------|
 |Santiment Basic| $ 49 | $ 44 |
 |Santiment Pro | $ 160 | $ 149 | 
