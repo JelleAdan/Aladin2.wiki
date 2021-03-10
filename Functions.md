@@ -13,8 +13,8 @@ Company| Monthly Pricing | Yearly |
 |Santiment Pro | $ 160 | $ 149 | 
 
 
-| Function | Santiment | Nansen | Glassnode
-| --- | --- |
+Santiment | Nansen | Glassnode
+| --- | --- | --- || --- |
 | Exchange flows |:heavy_check_mark: | :heavy_check_mark: |
 | Balances per wallet | :heavy_check_mark: |
 | Average purchase value per wallet | :x: |
