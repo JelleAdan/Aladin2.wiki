@@ -12,9 +12,10 @@
 | Balances per wallet | :heavy_check_mark: |
 | Average purchase value per wallet | :x: |
 | Average profit value per wallet | :heavy_check_mark: |
-| Financial data | :heavy_check_mark: 
+| Financial data | :heavy_check_mark: |
+| Social/Sentiment | :heavy_check_mark: 
 
-[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
+|[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
 | --- | 
 DEX Trades
 Ethereum Spent
@@ -25,6 +26,8 @@ Price in BTC
 Price in USD
 Spent Coin Cost
 Trading Volume in USD
+
+
 
 
 
