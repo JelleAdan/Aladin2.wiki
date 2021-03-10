@@ -23,14 +23,14 @@ Market Cap in USD | Sentiment Metrics |  | Realized Value | Circulation
 Mean Coin Age | Social Dominance |  | Daily Active Addresses | Dormant Circulation
 OHLC (Open-High-Low-Close) | Social  Volume |  | Daily Active Deposits | Holders Distribution
 Price in BTC | Top Social Gainers/Losers |  |  Network Growth | ETH 2.0
-Price in USD |  |  | Exchange Funds Flow
-Spent Coin Cost |  | | Labeled Balance
-Trading Volume in USD |  |  | Labeled Exchange
- |  |  | Labeled Flow
- |  |  | Supply On Or Outside Exchanges
- |  |  | Top Holders
- |  |  | Transaction Volume
- |  |  | Velocity
+Price in USD |  |  |  | Exchange Funds Flow
+Spent Coin Cost |  |  | | Labeled Balance
+Trading Volume in USD ||    |  | Labeled Exchange
+ |  |  |  |  | Labeled Flow
+ |  |  |  |  | Supply On Or Outside Exchanges
+ |  |  |  |  |Top Holders
+ |  |  |  |  |Transaction Volume
+ |  |  |  |  |Velocity
 
 ## Token Age Consumed - [INFO](https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/)
 
