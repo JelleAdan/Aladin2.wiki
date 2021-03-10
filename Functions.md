@@ -11,7 +11,9 @@ Company | Monthly Pricing | Yearly |
 ------------ | -------------| -------------|
 |Santiment Basic| $ 49 | $ 44 |
 |Santiment Pro | $ 160 | $ 149 | 
-
+|Nansen Standard| $ 149 | $ 116 | 
+|Nansen VIP| $ 1.450 | $ 1.450 | 
+|Nansen ALPHA| $ 2.500 | $ 2.500 | 
 
 Function | Santiment | Nansen | Glassnode |
 --- | --- | --- |--- |
