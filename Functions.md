@@ -15,7 +15,7 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-Financial Data Santiment | | Social/Sentiment
+Financial Data Santiment | | Social & Sentiment
 ------------ | -------------
 DEX Trades | Community Messages Count
 Ethereum Spent | Emerging Trends
@@ -23,9 +23,9 @@ Market Cap in USD | Sentiment Metrics
 Mean Coin Age | Social Dominance
 OHLC (Open-High-Low-Close) | Social Volume
 Price in BTC | Top Social Gainers/Losers
-Price in USD |
-Spent Coin Cost |
-Trading Volume in USD |
+Price in USD | xx
+Spent Coin Cost | xx
+Trading Volume in USD | xx
 
 First Header | Second Header
 ------------ | -------------
