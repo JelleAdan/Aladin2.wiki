@@ -19,6 +19,14 @@
 
 From a fundamental perspective, spikes in Token Age Consumed are one of the most reliable volatility markers in crypto. When a lot of ‘old money’ begins to move, there’s nearly always a good reason for it. Whatever it is - you want to know when it happens.
 
+## Spot tops with Price - Network Activity divergences - [INFO](https://academy.santiment.net/education-and-use-cases/how-to-spot-tops-with-price---network-activity-divergences/)
+
+Two metrics that are great at highlighting network activity trends are:
+
+Daily Active Addresses (DAA) - the total number of unique network addresses involved in daily transactions
+Network Growth - the number of new addresses created on the network each day
+If these indicators spike during a pump - signaling a rise in speculative interest - but begin to decline shortly after, it can often signal an incoming correction.
+
 ## Long-term Holder Positions - [INFO](https://insights.glassnode.com/the-week-on-chain-week-10-2021/)
 
 - Age of Coins per Wallet
