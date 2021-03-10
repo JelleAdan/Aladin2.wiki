@@ -7,6 +7,12 @@
 
 ## Competition analysis 
 
+Company| Monthly Pricing| | Yearly |
+| --- | --- | --- |
+Santiment Basic| $ 49 | $ 44 |
+Santiment Pro | $ 160 | $ 149 | 
+
+
 | Function | Santiment |
 | --- | --- |
 | Balances per wallet | :heavy_check_mark: |
@@ -47,6 +53,8 @@ Two metrics that are great at highlighting network activity trends are:
 Daily Active Addresses (DAA) - the total number of unique network addresses involved in daily transactions
 Network Growth - the number of new addresses created on the network each day
 If these indicators spike during a pump - signaling a rise in speculative interest - but begin to decline shortly after, it can often signal an incoming correction.
+
+
 
 ## Long-term Holder Positions - [INFO](https://insights.glassnode.com/the-week-on-chain-week-10-2021/)
 
