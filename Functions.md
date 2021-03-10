@@ -16,7 +16,7 @@ Company | Monthly Pricing | Yearly |
 Function | Santiment | Nansen | Glassnode |
 --- | --- | --- |--- |
 | Exchange flows |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Stablecoins one exchanges |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Stablecoins on exchanges |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Balances per wallet | :heavy_check_mark: |
 | Average purchase value per wallet | :x: |
 | Average profit value per wallet | :heavy_check_mark: |
@@ -70,3 +70,6 @@ Long-term holders (LTH) are classified as those who hold coins older than 155-da
 
 Short-term holders (STH) are classified as those owning relatively young coins (< 155-days old). STHs typically make up the majority of day-to-day traffic on-chain. In on-chain analysis, we often assume STHs are transient users, speculators and day-traders whom are more sensitive to price volatility.
 
+## Interesting Articles
+
+https://decrypt.co/19423/we-tracked-133000-ethereum-names-and-exposed-their-secrets
