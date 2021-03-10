@@ -15,7 +15,7 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-Financial Data Santiment | Social & Sentiment | Development | Network Value (On-Chain) | Network Value (On-Chain) | 
+Financial Data Santiment | Social & Sentiment | Development | Network Value & Activity (On-Chain) | Other On-Chain metrics | 
 ------------ | ------------- | ------------- | ------------- | -------------
 DEX Trades | Community Messages Count | Development Activity | Market Value To Realized Value
 Ethereum Spent | Emerging Trends | Github Activity | NVT
