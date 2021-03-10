@@ -15,7 +15,7 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-|[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |[Social/Sentiment](https://academy.santiment.net/metrics/#social-sentiment)
+|[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
 | --- | 
 |DEX Trades|
 |Ethereum Spent|
@@ -26,6 +26,8 @@
 |Price in USD|
 |Spent Coin Cost|
 |Trading Volume in USD|
+
+[Social/Sentiment](https://academy.santiment.net/metrics/#social-sentiment)
 
 
 
