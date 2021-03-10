@@ -18,6 +18,7 @@ Function | Santiment | Nansen | Glassnode |
 | Exchange flows |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Stablecoins on exchanges |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Balances per wallet | :heavy_check_mark: |
+| Wallet Labels | :x: | :heavy_check_mark: | :x: |
 | Average purchase value per wallet | :x: |
 | Average profit value per wallet | :heavy_check_mark: |
 | Financial data | :heavy_check_mark: |
