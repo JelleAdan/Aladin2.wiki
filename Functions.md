@@ -15,22 +15,19 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-Financial Data Santiment | Social & Sentiment
------------- | -------------
-DEX Trades | Community Messages Count
-Ethereum Spent | Emerging Trends
-Market Cap in USD | Sentiment Metrics
-Mean Coin Age | Social Dominance
-OHLC (Open-High-Low-Close) | Social Volume
-Price in BTC | Top Social Gainers/Losers
-Price in USD | 
-Spent Coin Cost | 
-Trading Volume in USD | 
+Financial Data Santiment | Social & Sentiment | Development
+------------ | ------------- | -------------
+DEX Trades | Community Messages Count | Development Activity
+Ethereum Spent | Emerging Trends | Github Activity
+Market Cap in USD | Sentiment Metrics | 
+Mean Coin Age | Social Dominance |
+OHLC (Open-High-Low-Close) | Social Volume |
+Price in BTC | Top Social Gainers/Losers |
+Price in USD |  |
+Spent Coin Cost | | 
+Trading Volume in USD |  |
 
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+
 
 
 
