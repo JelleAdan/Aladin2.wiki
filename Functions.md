@@ -19,7 +19,7 @@
 
 From a fundamental perspective, spikes in Token Age Consumed are one of the most reliable volatility markers in crypto. When a lot of ‘old money’ begins to move, there’s nearly always a good reason for it. Whatever it is - you want to know when it happens.
 
-## Spot tops with Price - Network Activity divergences - [INFO](https://academy.santiment.net/education-and-use-cases/how-to-spot-tops-with-price---network-activity-divergences/)
+## Network Activity divergences - [INFO](https://academy.santiment.net/education-and-use-cases/how-to-spot-tops-with-price---network-activity-divergences/)
 
 Two metrics that are great at highlighting network activity trends are:
 
