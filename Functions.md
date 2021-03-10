@@ -15,6 +15,8 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
+[Santiment](https://academy.santiment.net/metrics/)
+
 Financial Data | Social & Sentiment | Development | Network Value & Activity (On-Chain) | Other On-Chain metrics | 
 ------------ | ------------- | ------------- | ------------- | -------------
 DEX Trades | Community Messages Count | Development Activity | Market Value To Realized Value | Age Consumed
