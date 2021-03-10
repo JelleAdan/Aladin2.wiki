@@ -8,10 +8,14 @@
 ## Competition analysis 
 
 | Function |Company| Monthly Pricing| | Yearly |
-| --- | --- | --- |
+------------ | -------------| -------------| -------------
 Santiment Basic| $ 49 | $ 44 |
 Santiment Pro | $ 160 | $ 149 | 
 
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
 
 | Function | Santiment |
 | --- | --- |
