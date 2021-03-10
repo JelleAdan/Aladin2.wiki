@@ -15,17 +15,17 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-|[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
+|[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |[Social/Sentiment](https://academy.santiment.net/metrics/#social-sentiment)
 | --- | 
-DEX Trades
-Ethereum Spent
-Market Cap in USD
-Mean Coin Age
-OHLC (Open-High-Low-Close)
-Price in BTC
-Price in USD
-Spent Coin Cost
-Trading Volume in USD
+|DEX Trades|
+|Ethereum Spent|
+|Market Cap in USD|
+|Mean Coin Age|
+|OHLC (Open-High-Low-Close)|
+|Price in BTC|
+|Price in USD|
+|Spent Coin Cost|
+|Trading Volume in USD|
 
 
 
