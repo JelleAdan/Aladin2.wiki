@@ -23,9 +23,9 @@ Market Cap in USD | Sentiment Metrics
 Mean Coin Age | Social Dominance
 OHLC (Open-High-Low-Close) | Social Volume
 Price in BTC | Top Social Gainers/Losers
-Price in USD | xx
-Spent Coin Cost | xx
-Trading Volume in USD | xx
+Price in USD | 
+Spent Coin Cost | 
+Trading Volume in USD | 
 
 First Header | Second Header
 ------------ | -------------
