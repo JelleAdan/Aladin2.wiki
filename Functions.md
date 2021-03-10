@@ -15,22 +15,22 @@
 | Financial data | :heavy_check_mark: |
 | Social/Sentiment | :heavy_check_mark: 
 
-Financial Data Santiment | Social & Sentiment | Development | Network Value & Activity (On-Chain) | Other On-Chain metrics | 
+Financial Data | Social & Sentiment | Development | Network Value & Activity (On-Chain) | Other On-Chain metrics | 
 ------------ | ------------- | ------------- | ------------- | -------------
-DEX Trades | Community Messages Count | Development Activity | Market Value To Realized Value
-Ethereum Spent | Emerging Trends | Github Activity | NVT
-Market Cap in USD | Sentiment Metrics |  | Realized Value
-Mean Coin Age | Social Dominance |  | Daily Active Addresses
-OHLC (Open-High-Low-Close) | Social  Volume |  | Daily Active Deposits
-Price in BTC | Top Social Gainers/Losers |  |  Network Growth
-Price in USD |  |  | 
-Spent Coin Cost |  | 
-Trading Volume in USD |  |  
-
-
-
-
-
+DEX Trades | Community Messages Count | Development Activity | Market Value To Realized Value | Age Consumed
+Ethereum Spent | Emerging Trends | Github Activity | NVT | Amount in Top Holders
+Market Cap in USD | Sentiment Metrics |  | Realized Value | Circulation
+Mean Coin Age | Social Dominance |  | Daily Active Addresses | Dormant Circulation
+OHLC (Open-High-Low-Close) | Social  Volume |  | Daily Active Deposits | Holders Distribution
+Price in BTC | Top Social Gainers/Losers |  |  Network Growth | ETH 2.0
+Price in USD |  |  | Exchange Funds Flow
+Spent Coin Cost |  | | Labeled Balance
+Trading Volume in USD |  |  | Labeled Exchange
+ |  |  | Labeled Flow
+ |  |  | Supply On Or Outside Exchanges
+ |  |  | Top Holders
+ |  |  | Transaction Volume
+ |  |  | Velocity
 
 ## Token Age Consumed - [INFO](https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/)
 
