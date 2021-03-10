@@ -14,8 +14,8 @@
 | Average profit value per wallet | :heavy_check_mark: |
 | Financial data | :heavy_check_mark: 
 
-| Function | [Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
-| --- | --- |
+[Financial Data Santiment](https://academy.santiment.net/metrics/#financial) |
+| --- | 
 DEX Trades
 Ethereum Spent
 Market Cap in USD
