@@ -3,7 +3,10 @@
 - Balances per wallet
 - Gemiddelde inkoopwaarde per token per wallet
 - Gemiddelde winst per wallet
-- Winst over de laatste x dagen: Bijvoorbeeld: uur, 6 uur, 12 uur, 24 uur, 72 uur, 1 week, 2 weken, 30 dagen, 90 dagen, 180 dagen, 360 dagen
+- Winst pet wallet over de laatste x dagen: Bijvoorbeeld: uur, 6 uur, 12 uur, 24 uur, 72 uur, 1 week, 2 weken, 30 dagen, 90 dagen, 180 dagen, 360 dagen
+- Verkoop top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
+- Aankoop top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
+- Drop-Outs top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
 
 ## Competition analysis 
 
@@ -44,6 +47,33 @@ Trading Volume in USD ||    |  | Labeled Exchange
  |  |  |  |  |Top Holders
  |  |  |  |  |Transaction Volume
  |  |  |  |  |Velocity
+
+[Nansen](https://nansen.ai/)
+
+Nansen has labeled 55M+ wallets on the Ethereum blockchain
+
+**Tokens on Exchanges**
+Tokens on centralized exchange wallets
+Tokens on DEX-trader wallet
+Tokens on Exchanges (Last 60 Days)
+Top Exchanges (w/ 7D Balance Change)
+Addresses Transacting with Exchanges e.g. depositors, withdrawers, Balance change
+
+**Notable Wallets and Transactions**
+Balance changes (Last 7 days)
+Top transactions (From --> To)
+Top Balances: (Label, Balance, % of total supply, Change (7D), Change (30D), Received, Sent, Days Since First Received, First Received At
+Top Holders: Balances (graph)
+
+**Hodler Segments**
+Seniority Distribution in addresses and % tokens (<7 days, 7-30 days, 30-60 days, 60-90 days, 90-365 days)
+Unique addresses per token
+
+**Dex Trades**
+Token price
+Total market cap
+Price ETH + DEX Volume (Dex, Time, Maker Amount, Maker Token, Taker Amount, Taker Token, Maker Name, Taker Name, Tx, Maker, Taker
+Weekly Trades per DEX (Etherscan labels)
 
 ## Token Age Consumed - [INFO](https://academy.santiment.net/education-and-use-cases/timing-market-volatility-with-token-age-consumed/)
 
