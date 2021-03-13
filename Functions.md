@@ -1,6 +1,9 @@
-## KILLER APPS
+## Killer Apps
 1. most profitable traders volgen / copytrading
 2. Front-runnen van whales die in batches kopen, middels data analyse per wallet.. 
+
+## Verzoek Martijn
+1. volgen van bepaalde wallets met data visualisatie 
 
 ## Balances per wallet
 
