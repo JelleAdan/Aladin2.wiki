@@ -12,7 +12,7 @@
 * Average profit per wallet
 * Profit per wallet over X period: Example: 1h, 6h, 12h, 24h, 72h, 1w, 22, 30 days, 90 days, 180 days, 360 days
 * Total sells top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
-* * Total left-overs for recent seller
+  * Total left-overs for recent seller
 * Total buys top 250 wallets for time periods: 1h, 4h, 12h, 24h, 1w, 1m
 * Drop-Outs top 250 wallets for time periods: 1h, 4h, 12h, 24h, 1w, 1m
 * For every wallet the possibility to click and see the last 5-10 transactions (maker/taker + labels)
