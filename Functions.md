@@ -5,12 +5,15 @@
 ## Request Martijn (VC)
 1. Following of direct wallets + data visualization 
 
-## Functionalities
+## Functionalities individual wallets
 
 * Balances per wallet
 * Average buy price per wallet per token
 * Average profit per wallet
 * Profit per wallet over X period: Example: 1h, 6h, 12h, 24h, 72h, 1w, 22, 30 days, 90 days, 180 days, 360 days
+
+## Functionalities Token Contracts
+
 * Total sells top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
   * Total left-overs for recent sellers
 * Total buys top 250 wallets for time periods: 1h, 4h, 12h, 24h, 1w, 1m
