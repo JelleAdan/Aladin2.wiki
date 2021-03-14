@@ -5,6 +5,9 @@
 ## Request Martijn (VC)
 1. Following of direct wallets + data visualization 
 
+## Data analysis
+1. analyze which wallets accumulate low and sell high repeatedly 
+
 ## Functionalities individual wallets
 
 * Balances per wallet
