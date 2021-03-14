@@ -2,10 +2,10 @@
 1. most profitable traders volgen / copytrading
 2. Front-runnen van whales die in batches kopen, middels data analyse per wallet.. 
 
-## Verzoek Martijn
+## Verzoek Martijn (VC)
 1. volgen van bepaalde wallets met data visualisatie 
 
-## Balances per wallet
+## Functionaliteiten
 
 - Balances per wallet
 - Gemiddelde inkoopwaarde per token per wallet
@@ -14,6 +14,7 @@
 - Verkoop top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
 - Aankoop top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
 - Drop-Outs top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
+- Per wallet een uitklapmogelijkheid om te zien waar de laatste 5-10 transacties naar toe zijn gegaan (Maker / Taker + wallet label)
 
 ## Competition analysis 
 
