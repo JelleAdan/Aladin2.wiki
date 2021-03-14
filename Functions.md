@@ -1,20 +1,21 @@
 ## Killer Apps
-1. most profitable traders volgen / copytrading
-2. Front-runnen van whales die in batches kopen, middels data analyse per wallet.. 
+1. Copytrading of most profitable wallets (Dex-traders)
+2. Data-analyses on trade behavior - some wallets always buy in batches for example: 50 ETH in 5 times 10 ETH. 
 
-## Verzoek Martijn (VC)
-1. volgen van bepaalde wallets met data visualisatie 
+## Request Martijn (VC)
+1. Following of direct wallets + data visualization 
 
-## Functionaliteiten
+## Functionalities
 
-- Balances per wallet
-- Gemiddelde inkoopwaarde per token per wallet
-- Gemiddelde winst per wallet
-- Winst pet wallet over de laatste x dagen: Bijvoorbeeld: uur, 6 uur, 12 uur, 24 uur, 72 uur, 1 week, 2 weken, 30 dagen, 90 dagen, 180 dagen, 360 dagen
-- Verkoop top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
-- Aankoop top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
-- Drop-Outs top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
-- Per wallet een uitklapmogelijkheid om te zien waar de laatste 5-10 transacties naar toe zijn gegaan (Maker / Taker + wallet label)
+* Balances per wallet
+* Average buy price per wallet per token
+* Average profit per wallet
+* Profit per wallet over X period: Example: 1h, 6h, 12h, 24h, 72h, 1w, 22, 30 days, 90 days, 180 days, 360 days
+* Total sells top 250 wallets per 1h, 4h, 12h, 24h, 1w, 1m
+* * Total left-overs for recent seller
+* Total buys top 250 wallets for time periods: 1h, 4h, 12h, 24h, 1w, 1m
+* Drop-Outs top 250 wallets for time periods: 1h, 4h, 12h, 24h, 1w, 1m
+* For every wallet the possibility to click and see the last 5-10 transactions (maker/taker + labels)
 
 ## Competition analysis 
 
