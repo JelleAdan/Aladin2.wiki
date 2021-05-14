@@ -1,6 +1,9 @@
 ## Killer Apps
 1. Copytrading of most profitable wallets (Dex-traders)
-2. Data-analyses on trade behavior - some wallets always buy in batches for example: 50 ETH in 5 times 10 ETH. 
+2. Data-analyses on trade behaviour - some wallets always buy in batches for example: 50 ETH in 5 times 10 ETH. 
+3. Check who the top farm depositors are, how many smart wallets are LPing, what they’re doing with their farmed tokens (dumping or 
+   re-investing), set alerts for the biggest ones, get notified when they add/withdraw/sell, etc.
+4. Auto-Apeing 
 
 ## Request Martijn (VC)
 1. Following of direct wallets + data visualization 
